@@ -1,0 +1,19 @@
+# Archivos compilados / caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales (para cuando empieces a usarlos)
+venv/
+.venv/
+env/
+
+# Configuración local de VS Code
+.vscode/
+
+# Variables de entorno y claves (seguridad)
+.env
+
+# Archivos temporales de Linux / editores
+*~
+.directory
