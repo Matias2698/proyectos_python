@@ -27,6 +27,7 @@ Solo necesitás tener instalado **Python 3**.
     ```
 
 ## Estructura del repositorio
+```Directory tree
 python-proyectos/
 ├── 01-juego-adivinanza/
 │   └── adivinanza.py
@@ -38,3 +39,4 @@ python-proyectos/
 │   └── generador_passwords.py
 ├── .gitignore
 └── README.md
+```
